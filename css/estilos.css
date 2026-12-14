@@ -347,6 +347,129 @@ form textarea:invalid {
 
 
 /* =====================================
+   PAGINAS DE DETALLE
+===================================== */
+
+.detalle h1 {
+    text-align: center;
+    color: #20252b;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    text-align: center;
+    color: #666666;
+    margin-bottom: 25px;
+}
+
+.imagen-detalle {
+    display: block;
+    width: 70%;
+    height: 350px;
+    margin: 20px auto;
+}
+
+.detalle p {
+    line-height: 1.6;
+}
+
+.detalle h2 {
+    margin-top: 30px;
+}
+
+/* VIDEO DE YOUTUBE */
+
+.video {
+    width: 80%;
+    margin: 20px auto;
+}
+
+.video iframe {
+    width: 100%;
+    height: 400px;
+    border: 0;
+}
+
+/* TABLA DE INFORMACION */
+
+.tabla-detalle {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+.tabla-detalle th {
+    width: 35%;
+    background-color: #20252b;
+    color: white;
+    text-align: left;
+}
+
+.tabla-detalle td {
+    background-color: #f5f5f5;
+    text-align: left;
+}
+
+/* VALORACION */
+
+.valoracion-detalle {
+    background-color: #66aa33;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin: 25px auto;
+    width: 50%;
+}
+
+.valoracion-detalle p {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.valoracion-detalle span {
+    font-size: 35px;
+    font-weight: bold;
+}
+
+/* ENLACES */
+
+.enlace-oficial {
+    text-align: center;
+    margin: 20px;
+}
+
+.enlace-oficial a {
+    display: inline-block;
+    background-color: #20252b;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+}
+
+.enlace-oficial a:hover {
+    background-color: #66aa33;
+}
+
+.volver {
+    text-align: center;
+    margin: 25px;
+}
+
+.volver a {
+    display: inline-block;
+    background-color: #20252b;
+    color: white;
+    padding: 12px;
+    margin: 5px;
+    text-decoration: none;
+}
+
+.volver a:hover {
+    background-color: #66aa33;
+}
+
+
+/* =====================================
    PIE DE PAGINA
 ===================================== */
 
