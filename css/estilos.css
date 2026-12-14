@@ -1,0 +1,370 @@
+
+/* =====================================
+   ESTILOS GENERALES
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    background-image: url("../imágenes/images.jpg");
+    background-repeat: repeat;
+    color: #333333;
+}
+
+
+/* =====================================
+   CABECERA
+===================================== */
+
+.cabecera {
+    background-color: #20252b;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a {
+    color: white;
+    text-decoration: none;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #66cc33;
+}
+
+.logo p {
+    color: #cccccc;
+    font-size: 10px;
+    margin-top: 5px;
+}
+
+
+/* =====================================
+   MENU DE NAVEGACION
+===================================== */
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    padding: 10px;
+}
+
+.menu a:hover {
+    color: #66cc33;
+    text-decoration: underline;
+}
+
+.menu a:active {
+    color: yellow;
+}
+
+
+/* =====================================
+   PAGINA DE INICIO
+===================================== */
+
+.bienvenida {
+    background-color: white;
+    width: 80%;
+    margin: 30px auto;
+    padding: 30px;
+    text-align: center;
+    border: 1px solid #cccccc;
+}
+
+.bienvenida h1 {
+    color: #20252b;
+    margin-bottom: 20px;
+}
+
+.bienvenida p {
+    color: #333333;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+.boton {
+    display: inline-block;
+    background-color: #66aa33;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+}
+
+.boton:hover {
+    background-color: #447722;
+}
+
+.boton:active {
+    background-color: #20252b;
+}
+
+
+/* =====================================
+   SECCIONES
+===================================== */
+
+.seccion {
+    background-color: white;
+    width: 90%;
+    margin: 25px auto;
+    padding: 20px;
+    border: 1px solid #cccccc;
+    color: #333333;
+}
+
+.seccion h1 {
+    text-align: center;
+    color: #20252b;
+    margin-bottom: 20px;
+}
+
+.seccion h2 {
+    color: #20252b;
+    border-bottom: 2px solid #66cc33;
+    padding-bottom: 10px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+.seccion ul {
+    margin-left: 30px;
+    line-height: 2;
+}
+
+
+/* =====================================
+   TARJETAS DE VIDEOJUEGOS
+===================================== */
+
+.juegos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.tarjeta {
+    width: 28%;
+    margin: 10px;
+    padding: 15px;
+    border: 1px solid #cccccc;
+    background-color: #ffffff;
+    text-align: center;
+    color: #333333;
+}
+
+.tarjeta h3 {
+    color: #20252b;
+    margin-bottom: 10px;
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 200px;
+    margin-bottom: 10px;
+}
+
+.tarjeta p {
+    text-align: left;
+    margin: 10px 0;
+    line-height: 1.5;
+}
+
+.tarjeta a {
+    display: inline-block;
+    background-color: #20252b;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    margin: 5px;
+}
+
+.tarjeta a:hover {
+    background-color: #66aa33;
+}
+
+.tarjeta a:active {
+    background-color: #111111;
+}
+
+.destacado {
+    color: #447722;
+    font-weight: bold;
+    text-align: center !important;
+}
+
+.puntuacion {
+    background-color: #66aa33;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center !important;
+    padding: 10px;
+}
+
+
+/* =====================================
+   COMENTARIOS
+===================================== */
+
+.comentario {
+    background-color: #f5f5f5;
+    border: 1px solid #cccccc;
+    padding: 15px;
+    margin: 10px 0;
+}
+
+.comentario h3 {
+    color: #447722;
+    margin-bottom: 8px;
+}
+
+.nota {
+    font-size: 12px;
+    color: #777777;
+    margin-top: 15px;
+}
+
+
+/* =====================================
+   TABLA DE VALORACIONES
+===================================== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th {
+    background-color: #20252b;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    border: 1px solid #cccccc;
+    padding: 12px;
+    text-align: center;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #eeeeee;
+}
+
+tfoot {
+    background-color: #dddddd;
+    font-weight: bold;
+}
+
+
+/* =====================================
+   FORMULARIO DE CONTACTO
+===================================== */
+
+form {
+    width: 80%;
+    margin: 20px auto;
+}
+
+form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #aaaaaa;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    border: 2px solid #447722;
+    outline: none;
+}
+
+
+/* =====================================
+   VALIDACION DE LOS CAMPOS
+===================================== */
+
+form input:valid {
+    background-color: #e8f5e1;
+}
+
+form input:invalid {
+    background-color: #ffe5e5;
+}
+
+form textarea:valid {
+    background-color: #e8f5e1;
+}
+
+form textarea:invalid {
+    background-color: #ffe5e5;
+}
+
+
+/* =====================================
+   BOTONES DEL FORMULARIO
+===================================== */
+
+.botones-formulario {
+    margin-top: 20px;
+}
+
+.botones-formulario input {
+    width: auto;
+    background-color: #20252b;
+    color: white;
+    padding: 12px 20px;
+    margin-right: 10px;
+    border: none;
+}
+
+.botones-formulario input:hover {
+    background-color: #66aa33;
+    cursor: pointer;
+}
+
+
+/* =====================================
+   PIE DE PAGINA
+===================================== */
+
+.pie {
+    background-color: #20252b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.pie a {
+    display: inline-block;
+    color: #66cc33;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.pie a:hover {
+    text-decoration: underline;
+}
