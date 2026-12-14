@@ -22,7 +22,7 @@ body {
 ===================================== */
 
 .cabecera {
-    background-color: #20252b;
+    background-color: #171B36;
     color: white;
     padding: 20px;
     display: flex;
@@ -38,7 +38,7 @@ body {
 }
 
 .logo span {
-    color: #66cc33;
+    color: #6554C0;
 }
 
 .logo p {
@@ -60,7 +60,7 @@ body {
 }
 
 .menu a:hover {
-    color: #66cc33;
+    color: #6554C0;
     text-decoration: underline;
 }
 
@@ -83,7 +83,7 @@ body {
 }
 
 .bienvenida h1 {
-    color: #20252b;
+    color: #171B36;
     margin-bottom: 20px;
 }
 
@@ -95,7 +95,7 @@ body {
 
 .boton {
     display: inline-block;
-    background-color: #66aa33;
+    background-color: #6554C0;
     color: white;
     padding: 12px 20px;
     text-decoration: none;
@@ -106,7 +106,7 @@ body {
 }
 
 .boton:active {
-    background-color: #20252b;
+    background-color: #171B36;
 }
 
 
@@ -125,13 +125,13 @@ body {
 
 .seccion h1 {
     text-align: center;
-    color: #20252b;
+    color: #171B36;
     margin-bottom: 20px;
 }
 
 .seccion h2 {
-    color: #20252b;
-    border-bottom: 2px solid #66cc33;
+    color: #171B36;
+    border-bottom: 2px solid #6554C0;
     padding-bottom: 10px;
     margin-top: 25px;
     margin-bottom: 15px;
@@ -164,7 +164,7 @@ body {
 }
 
 .tarjeta h3 {
-    color: #20252b;
+    color: #171B36;
     margin-bottom: 10px;
 }
 
@@ -182,7 +182,7 @@ body {
 
 .tarjeta a {
     display: inline-block;
-    background-color: #20252b;
+    background-color: #171B36;
     color: white;
     text-decoration: none;
     padding: 10px;
@@ -190,7 +190,7 @@ body {
 }
 
 .tarjeta a:hover {
-    background-color: #66aa33;
+    background-color: #6554C0;
 }
 
 .tarjeta a:active {
@@ -204,7 +204,7 @@ body {
 }
 
 .puntuacion {
-    background-color: #66aa33;
+    background-color: #6554C0;
     color: white;
     font-size: 24px;
     font-weight: bold;
@@ -218,7 +218,7 @@ body {
 ===================================== */
 
 .comentario {
-    background-color: #f5f5f5;
+    background-color: #F1F2F8;
     border: 1px solid #cccccc;
     padding: 15px;
     margin: 10px 0;
@@ -247,7 +247,7 @@ table {
 }
 
 th {
-    background-color: #20252b;
+    background-color: #171B36;
     color: white;
     padding: 12px;
 }
@@ -333,7 +333,7 @@ form textarea:invalid {
 
 .botones-formulario input {
     width: auto;
-    background-color: #20252b;
+    background-color: #171B36;
     color: white;
     padding: 12px 20px;
     margin-right: 10px;
@@ -341,7 +341,7 @@ form textarea:invalid {
 }
 
 .botones-formulario input:hover {
-    background-color: #66aa33;
+    background-color: #6554C0;
     cursor: pointer;
 }
 
@@ -352,13 +352,13 @@ form textarea:invalid {
 
 .detalle h1 {
     text-align: center;
-    color: #20252b;
+    color: #171B36;
     margin-bottom: 10px;
 }
 
 .subtitulo {
     text-align: center;
-    color: #666666;
+    color: #555B78;
     margin-bottom: 25px;
 }
 
@@ -400,20 +400,20 @@ form textarea:invalid {
 
 .tabla-detalle th {
     width: 35%;
-    background-color: #20252b;
+    background-color: #171B36;
     color: white;
     text-align: left;
 }
 
 .tabla-detalle td {
-    background-color: #f5f5f5;
+    background-color: #F1F2F8;
     text-align: left;
 }
 
 /* VALORACION */
 
 .valoracion-detalle {
-    background-color: #66aa33;
+    background-color: #6554C0;
     color: white;
     text-align: center;
     padding: 20px;
@@ -440,14 +440,14 @@ form textarea:invalid {
 
 .enlace-oficial a {
     display: inline-block;
-    background-color: #20252b;
+    background-color: #171B36;
     color: white;
     padding: 12px 20px;
     text-decoration: none;
 }
 
 .enlace-oficial a:hover {
-    background-color: #66aa33;
+    background-color: #6554C0;
 }
 
 .volver {
@@ -457,7 +457,7 @@ form textarea:invalid {
 
 .volver a {
     display: inline-block;
-    background-color: #20252b;
+    background-color: #171B36;
     color: white;
     padding: 12px;
     margin: 5px;
@@ -465,7 +465,7 @@ form textarea:invalid {
 }
 
 .volver a:hover {
-    background-color: #66aa33;
+    background-color: #6554C0;
 }
 
 
@@ -474,7 +474,7 @@ form textarea:invalid {
 ===================================== */
 
 .pie {
-    background-color: #20252b;
+    background-color: #171B36;
     color: white;
     text-align: center;
     padding: 20px;
@@ -483,7 +483,7 @@ form textarea:invalid {
 
 .pie a {
     display: inline-block;
-    color: #66cc33;
+    color: #6554C0;
     text-decoration: none;
     margin-top: 10px;
 }
